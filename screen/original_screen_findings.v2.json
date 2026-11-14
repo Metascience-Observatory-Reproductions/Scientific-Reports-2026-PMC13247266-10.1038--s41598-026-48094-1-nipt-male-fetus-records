@@ -1,0 +1,562 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41598-026-48094-1",
+  "run_id": "r_rng_37e1d6348367e1d6",
+  "paper_metadata": {
+    "authors": "Xiaoya Luo, Jiali Wang, Yanlan Yang, Cuihua He",
+    "journal": "Scientific Reports",
+    "year": 2026,
+    "doi": "10.1038/s41598-026-48094-1",
+    "journal_normalized": "Scientific Reports",
+    "authors_list": [
+      {
+        "given": "Xiaoya",
+        "family": "Luo",
+        "full": "Xiaoya Luo"
+      },
+      {
+        "given": "Jiali",
+        "family": "Wang",
+        "full": "Jiali Wang"
+      },
+      {
+        "given": "Yanlan",
+        "family": "Yang",
+        "full": "Yanlan Yang"
+      },
+      {
+        "given": "Cuihua",
+        "family": "He",
+        "full": "Cuihua He"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41598_2026_48094_moesm1__x_r_mt_123",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41598_2026_48094_MOESM1_ESM.xlsx sheet 男胎检测数据, columns '原始读段数', '在参考基因组上比对的比例', '重复读段的比例'…",
+      "description": "41598_2026_48094_MOESM1_ESM.xlsx sheet 男胎检测数据, columns '原始读段数', '在参考基因组上比对的比例', '重复读段的比例', '唯一比对的读段数 ' and 5 more: 3600 values in 9 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(123) (largest residual 6.0e-08 of the value range; a chance match this close is expected about 10^-1236 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41598_2026_48094_MOESM1_ESM.xlsx sheet 男胎检测数据, columns '原始读段数', '在参考基因组上比对的比例', '重复读段的比例', '唯一比对的读段数  ' and 5 more, cells L684:L1083",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41598_2026_48094_MOESM1_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:normal:even",
+        "seed": 123,
+        "stream_position": 3600,
+        "n_values": 3600,
+        "n_blocks": 9,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 4107.5,
+        "log10_chance": -1236.5,
+        "sheet": "男胎检测数据",
+        "column": "原始读段数",
+        "cells": [
+          "L684:L1083"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          4491797.0,
+          5843072.0,
+          4918218.0,
+          4214918.0,
+          5299863.0,
+          5612759.0,
+          4625000.0,
+          2132408.0,
+          6262661.0,
+          3977701.0,
+          4362058.0,
+          6245875.0,
+          2879248.0,
+          3636973.0,
+          3978831.0,
+          3439440.0,
+          5752520.0,
+          5906850.0,
+          5175811.0,
+          4275647.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          4491796.772809,
+          5843072.458161,
+          4918218.302446,
+          4214918.292102,
+          5299863.203695,
+          5612758.524728,
+          4625000.399737,
+          2132408.341174,
+          6262660.640283,
+          3977701.442312,
+          4362058.129057,
+          6245875.089534,
+          2879247.827268,
+          3636973.160236,
+          3978830.94278,
+          3439439.789761,
+          5752520.433975,
+          5906850.100958,
+          5175810.947651,
+          4275647.354109
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 3600,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "原始读段数",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 6.024395854276426e-08,
+            "excess_bits": 4107.498584261512,
+            "log10_chance": -1236.480281010052,
+            "loc": null,
+            "scale": null,
+            "a": 4696305.353805095,
+            "b": 957333.6880559396,
+            "max_abs_resid": 0.5152553720399737,
+            "tolerance": 0.5000000005,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 4696305.37,
+              "b": 957333.686,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 4000,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "在参考基因组上比对的比例",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.0393543815650444e-09,
+            "excess_bits": 3766.462052598679,
+            "log10_chance": -1133.81805536233,
+            "loc": null,
+            "scale": null,
+            "a": 0.7977189386500827,
+            "b": 0.014946427852460488,
+            "max_abs_resid": 5.057237961736405e-10,
+            "tolerance": 5.000000005e-07,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.7977189389547501,
+              "b": 0.01494642780401709,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 1,
+              "misses_printed_precision_by_steps": 0.0
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 4400,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "重复读段的比例",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.0753050907585447e-08,
+            "excess_bits": 4097.703310548123,
+            "log10_chance": -1233.531609806583,
+            "loc": null,
+            "scale": null,
+            "a": 0.030474197304102228,
+            "b": 0.0027610004601984297,
+            "max_abs_resid": 5.264922421643892e-10,
+            "tolerance": 5.000000005e-07,
+            "kit_block": "F1B3",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.0304741973158262,
+              "b": 0.0027610001979176554,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": 0.0
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 4800,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "唯一比对的读段数  ",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 7.969133116980289e-08,
+            "excess_bits": 4104.932053376531,
+            "log10_chance": -1235.7076782288746,
+            "loc": null,
+            "scale": null,
+            "a": 3549130.7649959032,
+            "b": 724978.8543932507,
+            "max_abs_resid": 0.5070202359929681,
+            "tolerance": 0.5000000005,
+            "kit_block": "F1B4",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 3549130.756,
+              "b": 724978.854,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 5200,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "13号染色体的Z值",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 5.4788766876149534e-11,
+            "excess_bits": 4113.130334314305,
+            "log10_chance": -1238.1756067040249,
+            "loc": null,
+            "scale": null,
+            "a": 2.4296016587488367e-12,
+            "b": 0.9999999999920356,
+            "max_abs_resid": 5.042761763718318e-10,
+            "tolerance": 5.000000005e-08,
+            "kit_block": "F1B5",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.0,
+              "b": 1.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 5600,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "18号染色体的Z值",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 5.40278874120222e-11,
+            "excess_bits": 4107.835476037494,
+            "log10_chance": -1236.581695539915,
+            "loc": null,
+            "scale": null,
+            "a": -8.428521769410224e-12,
+            "b": 1.0000000000049083,
+            "max_abs_resid": 5.045390494284874e-10,
+            "tolerance": 5.000000005e-08,
+            "kit_block": "F1B6",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": -0.0,
+              "b": 1.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 6000,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "21号染色体的Z值",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.4770409602866285e-09,
+            "excess_bits": 4339.039958861311,
+            "log10_chance": -1306.1811800018615,
+            "loc": null,
+            "scale": null,
+            "a": -5.415079495918462e-11,
+            "b": 1.0000000000094396,
+            "max_abs_resid": 1.5918849314410378e-08,
+            "tolerance": 5.000000005e-08,
+            "kit_block": "F1B7",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": -0.0,
+              "b": 1.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 6400,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "X染色体的Z值",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 4.439011077858625e-11,
+            "excess_bits": 3934.9914684375326,
+            "log10_chance": -1184.5504646815534,
+            "loc": null,
+            "scale": null,
+            "a": 2.649529120407612e-11,
+            "b": 0.9999999999938445,
+            "max_abs_resid": 5.232181354841714e-10,
+            "tolerance": 5.000000005e-08,
+            "kit_block": "F1B8",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.0,
+              "b": 1.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 123,
+            "offset": 6800,
+            "n": 400,
+            "obs_start": 682,
+            "obs_end": 1082,
+            "axis": "column",
+            "family": "Y染色体的Z值",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 4.9135510514876237e-11,
+            "excess_bits": 3973.0612000529113,
+            "log10_chance": -1196.0105958246597,
+            "loc": null,
+            "scale": null,
+            "a": -1.7922028444639082e-11,
+            "b": 0.9999999999845871,
+            "max_abs_resid": 5.408022918373945e-10,
+            "tolerance": 5.000000005000001e-06,
+            "kit_block": "F1B9",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": -0.0,
+              "b": 1.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 123: 9 matched block(s) ----\nset.seed(123)\n# stream position 3600: sheet 男胎检测数据 原始读段数 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.15e-01)\nrnorm(400, 4.69631e+06, 957334)\n# stream position 4000: sheet 男胎检测数据 在参考基因组上比对的比例 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.06e-10)\nrnorm(400, 0.797719, 0.0149464)\n# stream position 4400: sheet 男胎检测数据 重复读段的比例 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.26e-10)\nrnorm(400, 0.0304742, 0.002761)\n# stream position 4800: sheet 男胎检测数据 唯一比对的读段数   axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.07e-01)\nrnorm(400, 3.54913e+06, 724979)\n# stream position 5200: sheet 男胎检测数据 13号染色体的Z值 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.04e-10)\nrnorm(400, 2.4296e-12, 1)\n# stream position 5600: sheet 男胎检测数据 18号染色体的Z值 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.05e-10)\nrnorm(400, -8.42852e-12, 1)\n# stream position 6000: sheet 男胎检测数据 21号染色体的Z值 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=1.59e-08)\nrnorm(400, -5.41508e-11, 1)\n# stream position 6400: sheet 男胎检测数据 X染色体的Z值 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.23e-10)\nrnorm(400, 2.64953e-11, 1)\n# stream position 6800: sheet 男胎检测数据 Y染色体的Z值 axis column [family] obs[682:1082] (source coordinate units; tier 1, n=400, max|resid|=5.41e-10)\nrnorm(400, -1.7922e-11, 1)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2",
+            "F1B3",
+            "F1B4",
+            "F1B5",
+            "F1B6",
+            "F1B7",
+            "F1B8",
+            "F1B9"
+          ],
+          "all_reproduced": false,
+          "python": null,
+          "r": "3398 of 3599 claimed values reproduced in R (201 more within one unit of the last printed digit).",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "L684:L1083"
+          ],
+          "label": "原始读段数",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "M684:M1083"
+          ],
+          "label": "在参考基因组上比对的比例",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "N684:N1083"
+          ],
+          "label": "重复读段的比例",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "O684:O1083"
+          ],
+          "label": "唯一比对的读段数  ",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "Q684:Q1083"
+          ],
+          "label": "13号染色体的Z值",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "R684:R1083"
+          ],
+          "label": "18号染色体的Z值",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "S684:S1083"
+          ],
+          "label": "21号染色体的Z值",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "T684:T1083"
+          ],
+          "label": "X染色体的Z值",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41598_2026_48094_MOESM1_ESM.xlsx",
+          "cells": [
+            "U684:U1083"
+          ],
+          "label": "Y染色体的Z值",
+          "approximate": false,
+          "sheet": "男胎检测数据"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41598_2026_48094_MOESM1_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41598_2026_48094_MOESM1_ESM.xlsx, sheet '男胎检测数据').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_c8b6cba4c0ed6877",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41598-026-48094-1.xml: 8 table(s) with cells, 30 numeric column(s)/row(s) of 8 or more values searched; 41598_2026_48094_MOESM1_ESM.xlsx: 1732 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T22:05:57+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "An integrated multi-factor decision model for personalized NIPT timing using BMI stratification"
+}
