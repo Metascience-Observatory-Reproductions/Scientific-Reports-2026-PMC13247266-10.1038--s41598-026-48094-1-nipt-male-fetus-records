@@ -12,6 +12,10 @@
 Xiaoya Luo, Jiali Wang, Yanlan Yang, Cuihua He. "An integrated multi-factor decision model for personalized NIPT timing using BMI stratification". *Scientific Reports* 16, article 17729 (2026).
 DOI: [10.1038/s41598-026-48094-1](https://doi.org/10.1038/s41598-026-48094-1) · Europe PMC: [PMC13247266](https://europepmc.org/article/PMC/PMC13247266)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The file is the article's "Supplementary Material 1", `41598_2026_48094_MOESM1_ESM.xlsx`. It has two sheets, `男胎检测数据` (1,082 rows × 31 columns; transcribed in full in `Scientific-Reports-2026-PMC13247266-10.1038--s41598-026-48094-1-nipt-male-fetus-records.csv`) and `女胎检测数据` (605 rows). The paper does not describe the workbook; it describes the data (Model construction, "Source of data"):
@@ -170,7 +174,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding). "This research was supported by the Key Research and Development Project of Sichuan Provincial Department of Science and Technology (Grant No. 2024YFFK0191) and the School-level Key Project of Chengdu Technological University (Grant No. 2023RC024)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
