@@ -3,8 +3,8 @@
 **Summary**
 
 - 3,596 of 3,600 cells in nine columns of the supplementary sheet `男胎检测数据` (male-fetus test records), rows 序号 683–1082, equal the output of R's default generator after `set.seed(123)` and `rnorm()`: raw read counts, aligned and duplicate read fractions, uniquely aligned read counts, and the Z-values of chromosomes 13, 18, 21, X and Y. Four further cells do not match (see "Not explained").
-- Recipe: nine consecutive blocks of 400 normal draws (stream positions 3600–7199), one block per column in the sheet's column order. The Z-value columns are the draws themselves; the other four are scaled with the mean and SD of the same column's rows 1–682.
-- The paper says the data "were obtained from the publicly available dataset for Problem C of the 2025 “Higher Education Society Cup” National Mathematical Contest in Modeling". It does not say the values were simulated.
+- Recipe: nine consecutive blocks of 400 normal draws (stream positions 3600–7199), one block per column in the sheet's column order. The Z-value columns are the draws themselves; the other four are scaled with the mean and SD of the same column's rows 1–682 (written out as constants in the code below).
+- The paper says the data "were obtained from the publicly available dataset for Problem C of the 2025 “Higher Education Society Cup” National Mathematical Contest in Modeling". It does not say the values were simulated. A second paper that cites the contest as its source also reports 1,082 male-fetus tests, so the generated rows were probably already in the contest's dataset (see "Open checks").
 - Rows 1–682 of the same sheet show no such match and behave differently from rows 683–1082 (for example, uniquely aligned reads correlate +0.995 with raw reads in rows 1–682, −0.009 in rows 683–1082; 71 matched rows have more uniquely aligned reads than raw reads).
 
 ## Paper
@@ -29,16 +29,19 @@ The matched columns (my translation of the sheet's headers) are 原始读段数 
 ## Finding
 
 ```r
-# rows 1-682 of a column: h; rows 683-1082: the 400 values below
+# Sheet 男胎检测数据, rows 序号 683-1082: nine columns of R normal draws
 set.seed(123)
 z <- rnorm(7200)                       # draws 1-3600 are not found in this sheet
 block <- function(k) z[3600 + 400 * (k - 1) + 1:400]
-raw      <- round(mean(h$raw)      + sd(h$raw)      * block(1))      # 原始读段数
-aligned  <- round(mean(h$aligned)  + sd(h$aligned)  * block(2), 9)   # 在参考基因组上比对的比例
-dup      <- round(mean(h$dup)      + sd(h$dup)      * block(3), 9)   # 重复读段的比例
-unique_r <- floor(mean(h$unique)   + sd(h$unique)   * block(4))      # 唯一比对的读段数
+# mean and SD (n - 1) of the same column in rows 1-682, as R computes them
+raw      <- round(4696305.3753665686  + 957333.69073842349    * block(1))     # 原始读段数
+aligned  <- round(0.79771893865982402 + 0.014946427850716088  * block(2), 9)  # 在参考基因组上比对的比例
+dup      <- round(0.030474197284457476 + 0.0027610004734146963 * block(3), 9) # 重复读段的比例
+unique_r <- floor(3549131.2463343106  + 724978.84557768248    * block(4))     # 唯一比对的读段数
 z13 <- round(block(5), 9); z18 <- round(block(6), 9); z21 <- round(block(7), 9)
-zX  <- round(block(8), 9); zY  <- round(block(9), 9)                 # Z-values: the draws themselves
+zX  <- round(block(8), 9); zY  <- round(block(9), 9)                # Z-values: the draws themselves
+out <- data.frame(id = 683:1082, raw, aligned, dup, unique_r, z13, z18, z21, zX, zY)
+write.csv(format(out, digits = 15), stdout(), row.names = FALSE, quote = FALSE)
 ```
 
 - Every column is a normal draw. The Z-value columns use mean 0 and SD 1, although the same columns in rows 1–682 have means between −0.14 and 0.90 and SDs between 1.13 and 1.47 (`checks.py`, 8).
@@ -85,7 +88,7 @@ Generated values are rounded as printed (`floor` for 唯一比对的读段数); 
 
 ## Open checks
 
-- Compare with the contest dataset on Zenodo (10.5281/zenodo.19276819), which was not downloaded here: does it contain the same seam and the same values in rows 683–1082? If so, the numbers entered before the authors' work.
+- Compare with the contest's own attachment (CUMCM 2025, Problem C), which was not downloaded here: does it contain the same seam and the same values in rows 683–1082? If so, the numbers entered before the authors' work. The Zenodo record 10.5281/zenodo.19276819 is the authors' own deposit (creators: the four authors; one file, `Raw Data.xlsx`, 481.7 kB, about the size of the supplementary workbook), not an independent copy. Ding et al., *Mathematics* 14(3):437 (2026), which names the CUMCM as its data source, reports 1,082 male-fetus tests, the row count of this sheet, which points to the contest dataset itself.
 - Look for an earlier version by the authors (preprint, thesis, competition paper); none was searched for here.
 - The screen of the other columns was not run with `--deep` (order-free matching against every indexed seed); VBA and Analysis ToolPak indexes were not searched.
 
@@ -159,7 +162,7 @@ cover the rest of the reproduction.
 | `replay.R` | the same recipe in base R |
 | `compare.csv` | published, generated and diff for the 3,600 cells (rows 683–1082) |
 | `checks.py` | the supporting observations above |
-| `screen/` | the original screen's findings and run metadata, the CSVs of the other columns, and the CPU `rngdetect screen` output for them |
+| `screen/` | the original screen's findings, the CSVs of the other columns, and the CPU `rngdetect screen` output for them |
 | `requirements.txt` | `numpy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 

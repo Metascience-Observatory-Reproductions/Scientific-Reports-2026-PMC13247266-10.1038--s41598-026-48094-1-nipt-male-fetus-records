@@ -6,3 +6,6 @@ sources/
 *.log
 *_log.txt
 log.txt
+
+# Python bytecode
+__pycache__/
